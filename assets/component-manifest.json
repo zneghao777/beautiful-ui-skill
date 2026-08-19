@@ -1,0 +1,156 @@
+{
+  "name": "beautiful-ui",
+  "source": "https://www.beautifului.dev/",
+  "license": "MIT",
+  "framework": "React client components",
+  "styling": "Tailwind utilities plus bundled upstream CSS",
+  "components": [
+    {
+      "slug": "loading-state",
+      "file": "LoadingState.tsx",
+      "description": "Pixel-grid loader with shimmer and elapsed time.",
+      "variants": ["Drive", "Dots", "Orbit", "Surfer"],
+      "dependencies": []
+    },
+    {
+      "slug": "thinking-state",
+      "file": "ThinkingState.tsx",
+      "description": "Expandable traces for steps, reasoning, search, and coding.",
+      "variants": ["Steps", "Reasoning", "Search", "Coding"],
+      "dependencies": []
+    },
+    {
+      "slug": "streaming-text",
+      "file": "StreamingText.tsx",
+      "description": "Streamed answer with inline sources, actions, and follow-ups.",
+      "variants": [],
+      "dependencies": []
+    },
+    {
+      "slug": "approval-card",
+      "file": "ApprovalCard.tsx",
+      "description": "Human-in-the-loop questions before an agent acts.",
+      "variants": [],
+      "dependencies": []
+    },
+    {
+      "slug": "tool-chips",
+      "file": "ToolChips.tsx",
+      "description": "Code edits and tool calls as expandable compact chips.",
+      "variants": [],
+      "dependencies": ["react-dom"]
+    },
+    {
+      "slug": "task-rows",
+      "file": "TaskRows.tsx",
+      "description": "Live agent task status rows for running, failed, and completed work.",
+      "variants": ["Capsules"],
+      "dependencies": []
+    },
+    {
+      "slug": "chat-composer",
+      "file": "ChatComposer.tsx",
+      "description": "Tabbed chat panel with reasoning replies and a composer.",
+      "variants": [],
+      "dependencies": ["posthog-js"]
+    },
+    {
+      "slug": "prompt-bar",
+      "file": "PromptBar.tsx",
+      "description": "Composer with sources, commands, model picker, dictation, and send.",
+      "variants": ["Rounded", "Pill"],
+      "dependencies": ["glimm"]
+    },
+    {
+      "slug": "recommendation-card",
+      "file": "RecommendationCard.tsx",
+      "description": "Agent suggestion with confidence, alternatives, and confirmation.",
+      "variants": [],
+      "dependencies": [],
+      "shared": ["Button.tsx"]
+    },
+    {
+      "slug": "context-cards",
+      "file": "ContextCards.tsx",
+      "description": "Retrieved knowledge chunks with their sources.",
+      "variants": [],
+      "dependencies": []
+    },
+    {
+      "slug": "diff-table",
+      "file": "DiffTable.tsx",
+      "description": "Reviewable AI-proposed edits across tabular data.",
+      "variants": [],
+      "dependencies": [],
+      "shared": ["Button.tsx"]
+    },
+    {
+      "slug": "records-table",
+      "file": "RecordsTable.tsx",
+      "description": "CRM-style AI grid with sorting, property configuration, and calculations.",
+      "variants": [],
+      "dependencies": [],
+      "shared": ["GlideMenu.tsx"]
+    },
+    {
+      "slug": "filter-table",
+      "file": "FilterTable.tsx",
+      "description": "Status chips that reorganize live task data.",
+      "variants": [],
+      "dependencies": []
+    },
+    {
+      "slug": "sidebar-nav",
+      "file": "SidebarNav.tsx",
+      "description": "Collapsible workspace and chat navigation with gliding hover states.",
+      "variants": [],
+      "dependencies": ["@central-icons-react/round-outlined-radius-2-stroke-2", "react-dom"],
+      "shared": ["GlideMenu.tsx"]
+    },
+    {
+      "slug": "search",
+      "file": "Search.tsx",
+      "description": "Command search with live filtering and an empty state.",
+      "variants": [],
+      "dependencies": [],
+      "shared": ["GlideMenu.tsx"]
+    },
+    {
+      "slug": "flowchart",
+      "file": "Flowchart.tsx",
+      "description": "Draggable workflow trigger and conditions on a dotted canvas.",
+      "variants": [],
+      "dependencies": []
+    },
+    {
+      "slug": "insight-cards",
+      "file": "InsightCards.tsx",
+      "description": "Paged agent insights with interactive live charts.",
+      "variants": [],
+      "dependencies": ["liveline"]
+    },
+    {
+      "slug": "code-block",
+      "file": "CodeBlock.tsx",
+      "description": "Agent-written code streaming line by line with copy support.",
+      "variants": [],
+      "dependencies": []
+    },
+    {
+      "slug": "fine-tune-card",
+      "file": "FineTuneCard.tsx",
+      "description": "Interactive design property inspector with scrubbable values.",
+      "variants": [],
+      "dependencies": [],
+      "shared": ["GlideMenu.tsx"]
+    },
+    {
+      "slug": "selection-actions",
+      "file": "SelectionActions.tsx",
+      "description": "Contextual AI editing bar attached to selected text.",
+      "variants": [],
+      "dependencies": ["iconoir-react"],
+      "shared": ["Shimmer.tsx", "StreamText.tsx"]
+    }
+  ]
+}

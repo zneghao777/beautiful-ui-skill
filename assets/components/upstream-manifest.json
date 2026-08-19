@@ -1,0 +1,107 @@
+{
+  "source": "https://www.beautifului.dev/",
+  "extractedAt": "2026-08-19T10:03:48.773Z",
+  "license": "MIT",
+  "components": [
+    {
+      "slug": "loading-state",
+      "filename": "LoadingState.tsx",
+      "bytes": 5058
+    },
+    {
+      "slug": "thinking-state",
+      "filename": "ThinkingState.tsx",
+      "bytes": 10978
+    },
+    {
+      "slug": "streaming-text",
+      "filename": "StreamingText.tsx",
+      "bytes": 9394
+    },
+    {
+      "slug": "approval-card",
+      "filename": "ApprovalCard.tsx",
+      "bytes": 10923
+    },
+    {
+      "slug": "tool-chips",
+      "filename": "ToolChips.tsx",
+      "bytes": 13193
+    },
+    {
+      "slug": "task-rows",
+      "filename": "TaskRows.tsx",
+      "bytes": 9012
+    },
+    {
+      "slug": "chat-composer",
+      "filename": "ChatComposer.tsx",
+      "bytes": 7423
+    },
+    {
+      "slug": "prompt-bar",
+      "filename": "PromptBar.tsx",
+      "bytes": 30976
+    },
+    {
+      "slug": "recommendation-card",
+      "filename": "RecommendationCard.tsx",
+      "bytes": 5690
+    },
+    {
+      "slug": "context-cards",
+      "filename": "ContextCards.tsx",
+      "bytes": 3803
+    },
+    {
+      "slug": "diff-table",
+      "filename": "DiffTable.tsx",
+      "bytes": 11424
+    },
+    {
+      "slug": "records-table",
+      "filename": "RecordsTable.tsx",
+      "bytes": 47658
+    },
+    {
+      "slug": "filter-table",
+      "filename": "FilterTable.tsx",
+      "bytes": 5067
+    },
+    {
+      "slug": "sidebar-nav",
+      "filename": "SidebarNav.tsx",
+      "bytes": 15927
+    },
+    {
+      "slug": "search",
+      "filename": "Search.tsx",
+      "bytes": 4144
+    },
+    {
+      "slug": "flowchart",
+      "filename": "Flowchart.tsx",
+      "bytes": 17567
+    },
+    {
+      "slug": "insight-cards",
+      "filename": "InsightCards.tsx",
+      "bytes": 18014
+    },
+    {
+      "slug": "code-block",
+      "filename": "CodeBlock.tsx",
+      "bytes": 4634
+    },
+    {
+      "slug": "fine-tune-card",
+      "filename": "FineTuneCard.tsx",
+      "bytes": 10140
+    },
+    {
+      "slug": "selection-actions",
+      "filename": "SelectionActions.tsx",
+      "bytes": 17787
+    }
+  ]
+}

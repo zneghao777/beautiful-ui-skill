@@ -1,0 +1,5 @@
+interface:
+  display_name: "Beautiful UI"
+  short_description: "Build polished AI-native React interfaces"
+  brand_color: "#5B7CFA"
+  default_prompt: "Use $beautiful-ui to add a polished AI-native interface component to this project."
